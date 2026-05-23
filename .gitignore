@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+api/node_modules
+api/dist
+frontend/node_modules
+frontend/dist
+*.log

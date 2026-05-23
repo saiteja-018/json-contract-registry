@@ -1,0 +1,13 @@
+{
+  "name": "json-contract-registry",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "test:e2e": "node scripts/e2e-check.mjs",
+    "test:e2e:up": "docker compose up -d --build && npm run test:e2e",
+    "test:e2e:clean": "docker compose down -v && docker compose up -d --build && npm run test:e2e"
+  },
+  "devDependencies": {
+    "playwright": "^1.59.1"
+  }
+}
